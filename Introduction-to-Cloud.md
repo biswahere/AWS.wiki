@@ -20,3 +20,13 @@ c)Since the traffic is varying , most of the servers will be idle
 
 
 All these taken care by Cloud.
+
+**What is Cloud Computing ?**
+
+Cloud Computing is a term which indicates delivery of computing resources - servers, storage, network etc. over internet and can be accessed from anywhere, anytime. 
+
+Cloud computing is:
+
+Storing data/applications on remote server
+Processing data/application from server
+Accessing data/application via internet anywhere , any time
